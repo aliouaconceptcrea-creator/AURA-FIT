@@ -62,9 +62,8 @@ on en est, et on a envie de lancer sa séance.
 
 | Priorité | Fonctionnalité |
 |----------|----------------|
+| Haute | ~~Bibliothèque de séances avec minuteur et séries~~ — **livrée en V1.1 le 10 décembre 2026** (6 séances, minuteur travail/repos, pause, suivant, écran de fin) |
 | Haute | Authentification (Firebase Auth : Google / Apple) |
-| Haute | Données réelles : HealthKit / Health Connect (pas, FC, sommeil) |
-| Haute | Bibliothèque de séances avec minuteur et séries |
 | Moyenne | Historique et statistiques mensuelles |
 | Moyenne | Défis entre amis et fil social |
 | Basse | Rappels intelligents et notifications |
@@ -97,6 +96,7 @@ on en est, et on a envie de lancer sa séance.
 - [x] Le QR code Snack fonctionne avec Expo Go.
 - [x] Les anneaux s'animent à l'ouverture sans erreur.
 - [x] Aucune dépendance hors template Snack.
+- [x] V1.1 : bibliothèque de 6 séances avec minuteur (travail/repos, séries, pause, suivant, écran de fin).
 - [ ] Testé sur un vrai téléphone (Expo Go) par Mourad.
 - [ ] Retours design notés pour la V1.1.
 
